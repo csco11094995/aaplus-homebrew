@@ -1,18 +1,18 @@
 {
   "format": 1,
-  "name": "Android Auto+ self-use (IHU 3.2)",
+  "name": "Android Auto+ 中文版 (IHU 3.2)",
   "discoverable": false,
   "apps": [
     {
       "id": "0x000000DA",
-      "name": "Android Auto+",
-      "version": "3.6.2",
-      "versionCode": 75,
-      "summary": "Android Auto 全屏与无线（手机热点 + 车机服务器 5277），仪表盘显示转向/地图。车机自带的 Android Auto 需先关闭自动启动。",
-      "author": "don2ccc / aaayd",
-      "url": "https://github.com/don2ccc/SensusAndroidAutoPlus/releases/download/v3.6.2/AndroidAutoPlus_v3.6.2.vbf",
-      "size": 2523580,
-      "sha256": "7c00ecc3f7b0509fdb4a33c854ff513d6e7ab69f6beff86e733c6151f71b5d49",
+      "name": "Android Auto+ 中文",
+      "version": "3.6.2-zh",
+      "versionCode": 76,
+      "summary": "Android Auto 全屏与无线（手机热点 + 车机服务器 5277），仪表盘显示转向/地图；界面已汉化。安装前先关掉车机自带 Android Auto 的自动启动。",
+      "author": "don2ccc / aaayd / 汉化",
+      "url": "packages/AndroidAutoPlus_v3.6.2-zh.vbf",
+      "size": 2524257,
+      "sha256": "77e213262c6ca42f2eeb670b7d248837f20d145d04bf5e858ca9aa3eefd9c02a",
       "ihu": [
         "3.2"
       ]
